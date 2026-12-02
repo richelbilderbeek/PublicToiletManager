@@ -1,5 +1,5 @@
 # Check links on the 16th day of the month.
-# 16th as the first letter of this repo is the 16th letter in the alphabet.
+# 16th as the first letter of the game name (PublicToiletManager) is the 16th letter in the alphabet.
 on:
   push:
   pull_request:

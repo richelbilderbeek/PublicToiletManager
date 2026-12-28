@@ -9,3 +9,6 @@ Zensical
 codecov
 png
 io
+Devlog
+devlog
+itchio
